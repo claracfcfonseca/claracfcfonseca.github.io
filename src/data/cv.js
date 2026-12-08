@@ -4,7 +4,7 @@ export const profile = {
   name: 'Clara Fonseca',
   roles: ['UX Design', 'Product Design', 'Legal Design'],
   location: 'Mogi das Cruzes – SP',
-  photo: '/clara.jpg',
+  photo: `${import.meta.env.BASE_URL}clara.jpg`,
   email: 'claracfcfonseca@gmail.com',
   // Shown only when showPhone is true (the site is public).
   phone: '(31) 99835-1208',

@@ -8,8 +8,8 @@ export default function Hero() {
           <img
             src={profile.photo}
             alt={`Foto de ${profile.name}, sorrindo`}
-            width="800"
-            height="800"
+            width="480"
+            height="480"
             fetchpriority="high"
           />
         </figure>

@@ -157,22 +157,22 @@ a { color: inherit; }
 }
 .hero__grid {
   display: grid;
-  gap: 2rem;
+  gap: 1.5rem;
 }
+/* Small round avatar — kept subtle since the source photo is low-res. */
 .hero__photo {
   margin: 0;
-  width: min(15rem, 70%);
-  aspect-ratio: 4 / 5;
-  border-radius: 999px 999px var(--radius) var(--radius); /* arch */
+  width: 5.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
   overflow: hidden;
   background: var(--accent-soft);
-  box-shadow: 0 20px 40px -24px #2b1f1c55;
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px var(--line);
 }
 .hero__photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 55% 25%;
+  object-fit: cover; /* source is pre-cropped square, centered on the face */
 }
 .hero__roles {
   font-size: 0.72rem;
@@ -444,12 +444,7 @@ a.card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px -12px #2b1f1
   .nav a:hover { background-size: 100% 2px; }
 
   .hero { padding: 6rem 0 6rem; }
-  .hero__grid {
-    grid-template-columns: 1fr minmax(16rem, 24rem);
-    align-items: center;
-    column-gap: 4rem;
-  }
-  .hero__photo { order: 2; width: 100%; }
+  .hero__photo { width: 7rem; }
   .hero__name { font-size: clamp(3rem, 6vw, 5rem); }
 
   .section .container {

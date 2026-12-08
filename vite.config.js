@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Served from https://claracfcfonseca.github.io/portifolio/ on GitHub Pages.
-// Change base to '/' if moved to a custom domain or a <user>.github.io repo.
+// Served from the root of https://claracfcfonseca.github.io/
+// (repo must be named claracfcfonseca.github.io).
 export default defineConfig({
-  base: '/portifolio/',
+  base: '/',
   plugins: [react()],
 })
